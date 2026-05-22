@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "content": "hi"
+    },
+    {
+        "role": "assistant",
+        "content": "How can I assist you today?"
+    },
+    {
+        "role": "user",
+        "content": "who is virat kohli"
+    },
+    {
+        "role": "assistant",
+        "content": "Virat Kohli is an Indian cricketer and former captain of the Indian national team. He's widely considered one of the greatest batsmen of all time. Born July 5, 1988, Kohli has won numerous awards, including the Sir Garfield Sobers Trophy for the ICC Cricketer of the Year. He's known for his exceptional batting skills, particularly his adaptability across various formats ( Tests, ODIs, and T20s)."
+    }
+]
